@@ -1,44 +1,36 @@
-<h1 align="center">Hola 👋, soy Bayron Stiven Torres Ramírez</h1>
-<h3 align="center">Estudiante de Ingeniería de Sistemas en UNIAJC, Cali 🌟</h3>
-
-<br>
-
-<p align="right">
-  <h3>Visitas al perfil:</h3>
-  <img src="https://komarev.com/ghpvc/?username=Zorua-SA&label=Profile%20views&color=0e75b6&style=flat" alt="Zorua-SA" />
-</p>
-
-<br>
-
-- 🎓 Estudiante de noveno semestre de **Ingeniería de Sistemas**
-- 🌱 Actualmente aprendiendo y aplicando **metodología Scrum** en mi proyecto de tesis
-- 💼 Busco una **práctica profesional** para fortalecer mis habilidades técnicas
-- 📫 Cómo contactarme: **bayronstivent@gmail.com**
-- ⚡ Dato curioso: Me apasiona el aprendizaje autónomo y los retos de desarrollo de software 🚀
-
-<br>
+<h1 align="center"><b>Hola, soy Bayron Stiven Torres Ramírez </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
 
+<img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre mí***
 
-<h3 align="left">Conéctate conmigo:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/bayron-torres" target="blank">
-    <img align="center"
-      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-      alt="bayron torres linkedin" height="30" width="40" />
-  </a>
-</p>
+Soy estudiante de noveno semestre de Ingeniería de Sistemas en la UNIAJC, Cali. Tengo experiencia académica en desarrollo de software, bases de datos y redes. Actualmente aplico metodología Scrum en el desarrollo de mi proyecto de tesis. Me apasiona aprender y construir cosas nuevas, productivas e innovadoras.
 
-<br>
+- 🌱 Actualmente estoy aprendiendo y aplicando...
+  - Metodología Scrum
+  - Desarrollo web con Java y JavaScript
+- 👯 Busco una práctica profesional para aportar valor a equipos de desarrollo.
+- ✔ Pregúntame lo que quieras, ¡con gusto ayudo!
+- ⚡ Fuera de la tecnología, me encanta la música 🎵, los videojuegos 🎮 y aprender cosas nuevas 📖.
+- 📫 Contáctame en: <a href="mailto:bayronstivent@gmail.com">bayronstivent@gmail.com</a>
 
-<h3 align="left">Lenguajes y Herramientas:</h3>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,js,html,css,mysql,git,github&perline=8" />
-  </a>
-</p>
+## Mis Habilidades
 
+<h4>Lenguajes</h4>
+<span>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54">
+</span>
+
+<h4>Herramientas y Tecnologías</h4>
+<span>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white">
+</span>
 
 
 <p>
@@ -47,4 +39,8 @@
     alt="Zorua-SA" />
 </p>
 
-[Zorua-SA](https://github.com/Zorua-SA)
+## Conéctate conmigo
+
+<a href="https://www.linkedin.com/in/bayron-torres">
+  <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
