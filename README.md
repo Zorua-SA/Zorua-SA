@@ -1,8 +1,8 @@
-<h1 align="center"><b>Hola, soy Bayron Stiven Torres Ramírez </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<h1 align="center"><b>Hola, soy Bayron Stiven Torres Ramírez </b><img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmlydXpid3UzYmNwNDZtczhzNTFzNG5oNjRkMHZkeTloampkcnh5cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fS12ACvVIBCBPToqCB/giphy.gif" width="35"></h1>
 
 <p><img align="right" src="https://github.com/Adam-pw/Adam-pw/blob/main/animation_500_kxa883sd.gif" alt="adam-pw" /></p>
 
-<img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre mí***
+<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTRleW5yZTRxcWs4OHBqZ3JxdXA3bTZwd2w5NWM3cGZ6NWMyd2FiZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/fV8Rp0D4UjozGLB2Ka/giphy.gif" width="30px">&nbsp;***Sobre mí***
 
 Soy estudiante de noveno semestre de Ingeniería de Sistemas en la UNIAJC, Cali. Tengo experiencia académica en desarrollo de software, bases de datos y redes. Actualmente aplico metodología Scrum en el desarrollo de mi proyecto de tesis. Me apasiona aprender y construir cosas nuevas, productivas e innovadoras.
 
